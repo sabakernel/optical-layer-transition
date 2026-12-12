@@ -1,5 +1,13 @@
 # Optical Noise Transition
 
+This library was developed primarily with AI assistance.  
+Please note that the code may contain AI-generated content and should be reviewed before use in production.
+
+このライブラリは主にAIの支援を受けて開発しました。  
+コードにはAIが生成したコンテンツが含まれているため、本番環境で使用する前に必ず確認してください。
+
+---
+
 WebGL 2.0 ベースの画像遷移エンジンです。複数の画像をレイヤーとして重ね、粒子状ノイズで滑らかに切り替えます。
 
 WebGL2 が利用できない環境では、Canvas 2D の CPU フォールバックへ自動切り替わります。CPU 版の遷移エフェクトは簡易的な格子状ノイズですが、レイヤーと再生の仕様および API は共通です。
